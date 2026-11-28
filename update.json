@@ -1,8 +1,1 @@
-﻿{
-    "magisk":  {
-                   "link":  "https://github.com/826146857/magisk-channel/releases/download/v30.7/Magisk-v30.7.apk",
-                   "versionCode":  30700,
-                   "version":  "30.7",
-                   "note":  "https://github.com/826146857/magisk-channel/releases/download/v30.7/notes.md"
-               }
-}
+{"magisk":{"version":"30.7","versionCode":30700,"link":"https://github.com/826146857/magisk-channel/releases/download/v30.7/Magisk-v30.7.apk","note":"https://github.com/826146857/magisk-channel/releases/download/v30.7/notes.md"}}
